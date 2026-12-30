@@ -1,4 +1,13 @@
-# a5snap
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/a5os-project/.github/main/profile/assets/banners/a5snap.webp" width="100%" alt="a5snap">
+</h1>
+
+<p align="center">
+  <a href="#annotate-a-capture">Annotate</a> ·
+  <a href="#scrolling-capture">Scrolling capture</a> ·
+  <a href="#desktop-integration">Desktop integration</a> ·
+  <a href="#development">Development</a>
+</p>
 
 Press **Print Screen** or search for **a5snap**. The display under the pointer freezes before the selection controls appear. Drag to capture a region, click a window to capture its visible rectangle, or click empty desktop space for the whole display. A window capture includes anything covering that window.
 
@@ -18,6 +27,8 @@ By default the result goes to the clipboard and a private PNG in the **Screensho
 **For sensitive material, hold Shift during selection** and use the solid black Redact tool before exporting. This keeps the original off disk and out of the clipboard.
 
 ## Annotate a capture
+
+![The a5snap editor with an arrow and a rectangle marking the accent colors in Settings](https://raw.githubusercontent.com/a5os-project/a5os/main/artwork/previews/screen-capture.png)
 
 Choose a tool in the toolbar or press its letter. The status bar shows how to use it and the size of the exported image. Hover over a tool or color to see its shortcut.
 
@@ -77,3 +88,7 @@ do not measure physical display latency.
 A5OS_CAPTURE_DRAG_TEST=1920x1080@240 bash tests/screen-capture-default.sh
 A5OS_CAPTURE_DRAG_TEST=3840x2160@240 bash tests/screen-capture-default.sh
 ```
+
+---
+
+Part of [A5OS](https://github.com/a5os-project/a5os), a keyboard-first GNOME desktop on Debian 14. [Report a bug](https://github.com/a5os-project/a5os/issues/new/choose) or read [how to contribute](https://github.com/a5os-project/.github/blob/main/CONTRIBUTING.md).
