@@ -1,0 +1,27 @@
+window.snap { --capture-accent: var(--a5os-tint, #ff9566); background: #17171f; color: #f7f7fa; }
+.snap headerbar .title { font-weight: 600; }
+.snap headerbar { background: #17171f; color: #f7f7fa; min-height: 42px; padding: 1px 4px; border: 0; box-shadow: none; }
+.snap headerbar windowcontrols button { min-width: 30px; min-height: 32px; padding: 0; }
+.snap button { background: transparent; color: #f7f7fa; box-shadow: none; border: 0; border-radius: 8px; }
+.snap button:hover { background: #373741; }
+/* The editor stays dark even with a light high-contrast desktop. */
+.snap headerbar windowcontrols button:hover { background: transparent; }
+.snap headerbar windowcontrols button:hover > image,
+.snap headerbar windowcontrols button:active > image { background: var(--horizon-control-bg, #373741); }
+.snap button:disabled { opacity: 0.42; }
+.snap button:checked { background: mix(#17171f, var(--capture-accent), .21); box-shadow: inset 0 0 0 1px var(--capture-accent); }
+.snap button:focus-visible { outline: 2px solid var(--capture-accent); outline-offset: 1px; }
+.snap button.suggested-action { background: var(--capture-accent); color: #241a16; font-weight: 600; padding: 0 10px; }
+.snap button.suggested-action:hover { background: mix(var(--capture-accent), white, .20); }
+.snap .toolbar-groups { margin-top: 12px; }
+.snap .toolbar-groups flowboxchild { padding: 0; background: transparent; }
+.snap .tools { padding: 5px; background: #24242e; border-radius: 12px; }
+.snap .tools button { padding: 4px; min-width: 24px; min-height: 24px; }
+.snap button.swatch { border-radius: 50%; }
+.snap button.swatch:checked { background: transparent; box-shadow: inset 0 0 0 2px #f7f7fa; }
+.snap entry.caption { margin: 8px 24px 0; background: #24242e; color: #f7f7fa; border: 1px solid #373741; caret-color: #f7f7fa; }
+.snap entry.caption:focus-within { outline: 2px solid var(--capture-accent); outline-offset: -2px; }
+.snap entry.caption placeholder { color: #bdbdc8; }
+.snap .status { padding: 10px 16px; background: #17171f; color: #bdbdc8; }
+.snap .active-tool { font-weight: 600; color: #f7f7fa; }
+.snap .dimensions { font-feature-settings: "tnum"; }

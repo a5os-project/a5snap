@@ -1,0 +1,25 @@
+[package]
+name = "a5snap"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "a5os_capture"
+path = "src/frame.rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+a5os-accent = { git = "https://github.com/a5os-project/a5os-ui", rev = "2089d5eff3f1b4a21e6f7798afa551dc6d2a42f1" }
+glib = "0.22"
+png = "0.18"
+gtk = { package = "gtk4", version = "0.11", features = ["v4_14"] }
+cairo-rs = { version = "0.22", features = ["png"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+codegen-units = 8

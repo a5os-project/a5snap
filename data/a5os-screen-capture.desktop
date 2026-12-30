@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=a5snap
+GenericName=Screenshot
+Comment=Capture a region, window or display and annotate it
+Exec=/usr/bin/a5snap
+Icon=a5snap
+Categories=Graphics;
+Keywords=Screen Capture;Screenshot;Print Screen;Capture;Snip;Annotate;

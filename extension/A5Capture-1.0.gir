@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<repository version="1.2"
+            xmlns="http://www.gtk.org/introspection/core/1.0"
+            xmlns:c="http://www.gtk.org/introspection/c/1.0">
+  <include name="GLib" version="2.0"/>
+  <include name="GObject" version="2.0"/>
+  <namespace name="A5Capture" version="1.0" shared-library="liba5os_capture.so"
+             c:identifier-prefixes="A5Capture" c:symbol-prefixes="a5_capture">
+    <function name="frame" c:identifier="a5_capture_frame">
+      <return-value transfer-ownership="full" nullable="1"><type name="GLib.Bytes"/></return-value>
+      <parameters>
+        <parameter name="stage" transfer-ownership="none"><type name="GObject.Object"/></parameter>
+        <parameter name="x" transfer-ownership="none"><type name="gint32"/></parameter>
+        <parameter name="y" transfer-ownership="none"><type name="gint32"/></parameter>
+        <parameter name="width" transfer-ownership="none"><type name="gint32"/></parameter>
+        <parameter name="height" transfer-ownership="none"><type name="gint32"/></parameter>
+      </parameters>
+    </function>
+  </namespace>
+</repository>

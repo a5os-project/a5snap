@@ -1,0 +1,7 @@
+{
+  "uuid": "screen-capture@a5os",
+  "name": "a5snap",
+  "description": "Capture and annotate screenshots with Print Screen or Take Screenshot.",
+  "shell-version": ["51"],
+  "version": 1
+}
